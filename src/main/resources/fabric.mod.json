@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "imposterknife",
+	"version": "${version}",
+	"name": "Imposter Knife",
+	"description": "Knife Mod! :D",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/imposter-knife/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.thebestloyalist.imposterknife.ImposterKnife"
+		],
+		"fabric-datagen": [
+			"net.thebestloyalist.imposterknife.ImposterKnifeDataGenerator"
+		],
+		"client": [
+			"net.thebestloyalist.imposterknife.ImposterKnifeClient"
+		]
+	},
+	"mixins": [
+		"imposterknife.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

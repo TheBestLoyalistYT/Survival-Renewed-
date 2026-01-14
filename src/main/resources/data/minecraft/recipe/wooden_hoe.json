@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:air"
+    ]
+  ],
+  "result": {
+    "id": "minecraft:barrier",
+    "count": 1
+  }
+}

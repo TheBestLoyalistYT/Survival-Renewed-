@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "imposterknife:flint_and_thread"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "imposterknife:flint_and_thread"
+      }
+    ]
+  }
+}

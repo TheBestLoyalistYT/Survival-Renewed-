@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "component": "imposterknife:bloody_knifey",
+    "ignore_default": true,
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "imposterknife:item/imposter_knife"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "imposterknife:item/imposter_knife_used"
+    },
+    "property": "minecraft:has_component"
+  }
+}

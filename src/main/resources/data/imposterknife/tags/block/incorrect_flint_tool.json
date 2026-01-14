@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#minecraft:incorrect_for_stone_tool"
+  ],
+  "remove": [
+    "#imposter-knife:needs_flint_tool"
+  ]
+}

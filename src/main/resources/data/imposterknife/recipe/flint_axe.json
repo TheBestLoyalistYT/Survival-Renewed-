@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:stick"
+    ],
+    [
+      "minecraft:flint"
+    ],
+    [
+      "minecraft:flint"
+    ],
+    [
+      "minecraft:vine"
+    ]
+  ],
+  "result": {
+    "id": "imposter-knife:flint_axe",
+    "count": 1
+  }
+}

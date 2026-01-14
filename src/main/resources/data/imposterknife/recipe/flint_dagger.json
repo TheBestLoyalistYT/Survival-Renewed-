@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:stick"
+    ],
+    [
+      "imposter-knife:flint_shard"
+    ],
+    [
+      "imposter-knife:grass_threads"
+    ]
+  ],
+  "result": {
+    "id": "imposter-knife:flint_dagger",
+    "count": 1
+  }
+}

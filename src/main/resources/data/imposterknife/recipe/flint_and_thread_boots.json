@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "$ $",
+    "# #"
+  ],
+  "key": {
+    "#": [
+      "minecraft:flint"
+    ],
+    "$": [
+      "imposter-knife:grass_threads"
+    ]
+  },
+  "result": {
+    "id": "imposter-knife:flint_and_thread_boots",
+    "count": 1
+  }
+}

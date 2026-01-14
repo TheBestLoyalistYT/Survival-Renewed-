@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      "minecraft:flint"
+    ]
+  ],
+  "result": {
+    "id": "imposter-knife:flint_shard",
+    "count": 2
+  }
+}
