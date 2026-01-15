@@ -10,6 +10,11 @@
   "item.imposterknife.flint_shovel": "Flint Shovel",
   "item.imposterknife.flint_sift": "Flint Sift",
 
+  "item.imposterknife.blood": "Blood Drop",
+  "block.imposterknife.blood_block": "Puddle of Blood",
+
+  "item.imposterknife.imposter_knife": "Imposter Knife",
+
   "item.imposterknife.flint_and_thread_chestplate": "Flint and Thread Chestplate",
   "item.imposterknife.flint_and_thread_leggings": "Flint and Thread Leggings",
   "item.imposterknife.flint_and_thread_boots": "Flint and Thread Boots"

@@ -52,8 +52,13 @@ public class ShockEffect extends StatusEffect {
                         (int)  Math.floor(entity.getY()),
                         (int)  Math.floor(entity.getZ())
                 );
+                Set<Block> nonoBlocks = Set.of(Blocks.AIR, Blocks.WATER, ModBlocks.BLOOD_BLOCK);
+                if (nonoBlocks.contains(world.getBlockState(pos.down()).getBlock())) {
 
-                world.setBlockState(pos, ModBlocks.BLOOD_BLOCK.getDefaultState());
+                }
+                else
+
+                 world.setBlockState(pos, ModBlocks.BLOOD_BLOCK.getDefaultState());
             }
 
             return true;
